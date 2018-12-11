@@ -2,9 +2,9 @@ This will be some ad-hoc information about plans for the future.
 
 We have ambition for confluent to support most used xCAT capability.  Currently things being targeted:
 * Improved interop
-    -Requests for oneshot or ongoing integration of confluent into other software will be entertained
-        -Current: confluent2lxca, confluent2xcat, confluent2ansible
-        -LXCA and xCAT should benefit from phase of discovery plugins as an alternative to the oneshot commands
+  * Requests for oneshot or ongoing integration of confluent into other software will be entertained
+    * Current: confluent2lxca, confluent2xcat, confluent2ansible
+    * LXCA and xCAT should benefit from phase of discovery plugins as an alternative to the oneshot commands
     -Confer discovery benefit to other software, possibilities could include: cobbler, warewulf, etc.
 -OS boot management (install).  Different from xCAT in:
     -Bulk OS transfer will default to https, with option to do http
