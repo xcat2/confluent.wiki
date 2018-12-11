@@ -1,7 +1,7 @@
 This will be some ad-hoc information about plans for the future.
 
 We have ambition for confluent to support most used xCAT capability.  Currently things being targeted:
--Improved interop
+* Improved interop
     -Requests for oneshot or ongoing integration of confluent into other software will be entertained
         -Current: confluent2lxca, confluent2xcat, confluent2ansible
         -LXCA and xCAT should benefit from phase of discovery plugins as an alternative to the oneshot commands
@@ -18,7 +18,7 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
     -Will assume tftp's role, if any, will be limited to transfer of iPXE
     -Will discontinue xNBA build, use iPXE directly (using the feature advertisement to detect difference between mismatched iPXE client and desired iPXE client)
     -Investigate use of cloud-init compatible structure
--Node 'self' APIs:
+* Node 'self' APIs:
     -autoyast/kickstart/preseed files shall no longer contain even the encrypted password (no way to control the
      requests to have nodes attempt authentication)
     -By default, will not be written to filesystem
@@ -36,6 +36,6 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
          /self/tlscertificate - Post CSR, received signed certificate (for non-ssh oriented setups)
          /self/rootpassword - Get crypted form of root password, or the fact that root password login is forbidden
          /self/deploystatus- Post current install progress.  Deploy workflow will be defined and 'self' will not be allowed to go backward.  Transitioning to 'complete' will deactivate the self apis.  'complete' or 'booted stateless' may trigger external software, e.g. an ansible playbook.
--'Genesis'
+* 'Genesis'
     -Strategy for bringing onboard generic BMCs and/or shared port XCC/IMMs (replace bmcsetup with a pyghmi based python script in 'genesis')
     -Context for in-band firmware updates without OS - runimage pretty much verbatim, not much to add
