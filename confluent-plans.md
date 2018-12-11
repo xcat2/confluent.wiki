@@ -39,3 +39,5 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
 * 'Genesis'
   * Strategy for bringing onboard generic BMCs and/or shared port XCC/IMMs (replace bmcsetup with a pyghmi based python script in 'genesis')
   * Context for in-band firmware updates without OS - runimage pretty much verbatim, not much to add
+
+One thing to either delegate to xCAT or to port-out from xCAT as verbatim as possible is stateless/statelite support.  While we have ideas on how to revamp many things that xCAT does, we may have no particular thoughts on how to make stateless/statelite fundamentally better.  Tweaks to integrate with some of the facilities mentioned above, but no fundamental changes.
