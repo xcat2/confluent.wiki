@@ -16,8 +16,10 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
   * root password will default to disabled rather than failing installs
   * More prominently support use of static IP addresses rather than leaving hosts DHCP
   * Will assume tftp's role, if any, will be limited to transfer of iPXE
-  * Will discontinue xNBA build, use iPXE directly (using the feature advertisement to detect difference between mismatched iPXE client and desired iPXE client)
+  * Will discontinue xNBA build, use iPXE without patches (using the feature advertisement to detect difference between mismatched iPXE client and desired iPXE client)
   * Investigate use of cloud-init compatible structure
+  * Do more 'baked in' implementation of the frequent add-ons (GPFS, nVidia, IFS, MOFED) potentially, as possible move 'otherpackages' type work into the images and into the installer phase to accelerate deployment/boot.
+  * Ascertain whether to carry forward custom postscript, do something different, or advocate for ansible/salt/etc for heavily custom flows.
 * Node 'self' APIs:
   * autoyast/kickstart/preseed files shall no longer contain even the encrypted password (no way to control the
      requests to have nodes attempt authentication)
@@ -31,6 +33,8 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
       * Call allows retrieving a one time 'bootstrap' credential that gets exchanged for a persistent credential that can be used
       * bootstrap credential passed either as part of initrd in network boot (policy permitting) or a nodemedia upload
    * Proposed APIs:
+       * /self/bmcconfiguration - Data for in-band 'configbmc' to be able to run
+       * /self/netconfig - Network configuration info to configure networks
        * /self/apikey- Get using bootstrap credential in header, receive persistent credential and disable bootstrap - stateless may require an open ended variant
        * /self/sshcertificate - Post public key, receive signed certificate (repeat for each key type)
        * /self/tlscertificate - Post CSR, received signed certificate (for non-ssh oriented setups)
