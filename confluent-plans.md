@@ -15,6 +15,7 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
   * Will not require a DHCP server
   * root password will default to disabled rather than failing installs
   * More prominently support use of static IP addresses rather than leaving hosts DHCP
+  * Can we get away without declaring node architecture explicitly?  PXE tells us on the fly, OS images being applied can be presumed that the user knows what they are doing...  Gap is whether something crops up in the remote media flow, though the remote media provider should almost certainly be able to provide if needed...
   * Will assume tftp's role, if any, will be limited to transfer of iPXE
   * Will discontinue xNBA build, use iPXE without patches (using the feature advertisement to detect difference between mismatched iPXE client and desired iPXE client)
   * Investigate use of cloud-init compatible structure
