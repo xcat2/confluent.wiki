@@ -35,6 +35,7 @@ We have ambition for confluent to support most used xCAT capability.  Currently 
       * bootstrap credential passed either as part of initrd in network boot (policy permitting) or a nodemedia upload
    * Proposed APIs:
        * /self/bmcconfiguration - Data for in-band 'configbmc' to be able to run
+       * /self/templates/<file>?node=<node> - Get a file from the currently associated 'deploy' image and apply template transform.  This will be available more freely as OS installers won't authenticate, and will be limited by deployment state.  If a file exists in a certain location with the node name, that will be used instead of expanding the template on the fly.  The templates should not contain any sensitive data (e.g. rootpw will be externalized to read from /self/rootpassword or cloud-init data.
        * /self/netconfig - Network configuration info to configure networks
        * /self/apikey- Get using bootstrap credential in header, receive persistent credential and disable bootstrap - stateless may require an open ended variant
        * /self/sshcertificate - Post public key, receive signed certificate (repeat for each key type)
